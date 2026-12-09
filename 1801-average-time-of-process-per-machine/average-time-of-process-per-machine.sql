@@ -5,7 +5,7 @@
 #a.process_id =b.process_id where a.activity_type='start' and b.activity_type='end'
 #group by a.machine_id;
 
-select a1.machine_id,
+select a2.machine_id,
 round(avg(a2.timestamp-a1.timestamp),3) as processing_time
 from activity a1 join activity a2
 on a1.machine_id=a2.machine_id and a1.process_id=a2.process_id
