@@ -6,4 +6,4 @@ select
  sum(if(state='approved',amount,0))as approved_total_amount
 
 from transactions
-group by  date_format(trans_date,'%Y-%m'),country;
+group by  month,country;
